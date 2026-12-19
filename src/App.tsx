@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import './App.css';
-import profile from './assets/reshma-profile-2.JPG';
+import profile from './assets/reshma-profile.jpeg';
 import whoosh from './assets/whoosh-rectangle.png';
 import assetz from './assets/assetz-rectangle.png';
 import bound from './assets/bound-rectangle.png';
