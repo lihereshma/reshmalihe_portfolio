@@ -25,9 +25,6 @@ import luxehouseLogo from "../assets/luxehouse-logo.webp";
 import reformSquare from "../assets/reform-square.png";
 import reformLogo from "../assets/reform-logo.webp";
 // import reformRectangle from "../assets/reform-rectangle.png";
-import specialistmatsSquare from "../assets/specialistmats-square.png";
-import specialistmatsLogo from "../assets/specialistmats-logo.webp";
-// import specialistmatsRectangle from "../assets/specialistmats-rectangle.png";
 import ulezSquare from "../assets/ulez-square.png";
 import ulezLogo from "../assets/ulez-logo.jpg";
 // import ulezRectangle from "../assets/ulez-rectangle.png";
@@ -286,26 +283,7 @@ function AllProjects() {
             link: "https://reformsocialgrill.co.uk/",
             layout: "reversed",
         },
-        {
-            name: "Specialistmats",
-            tags: [
-                "HTML5",
-                "CSS3",
-                "React",
-                "Vite",
-                "Tailwind CSS",
-                "Filament",
-                "APIs",
-                "Git",
-                "Lovable AI",
-            ],
-            description:
-                "Built using React + TypeScript (Vite) with a Filament backend, managed through Git, and styled using custom HTML/CSS. The foundation was generated via Lovable AI and enhanced with custom features.",
-            logo: specialistmatsLogo,
-            square: specialistmatsSquare,
-            link: "https://www.specialistmats.co.uk/",
-            layout: "default",
-        },
+
     ];
 
     return (
@@ -315,7 +293,7 @@ function AllProjects() {
                 className="relative">
                 <div className="lg:w-[800px] lg:h-[800px] w-[600px] h-[600px] absolute top-10 -right-[400px] border border-darkGray rounded-full -z-10"></div>
 
-                <div className="mb-20 text-center">
+                <div className="mb-20 text-center portfolio-enter">
                     <h3 className="text-5xl lg:text-7rem font-semibold font-mono">All Projects</h3>
                 </div>
 
@@ -326,7 +304,7 @@ function AllProjects() {
                         return (
                             <div
                                 key={index}
-                                className={`grid gap-10 lg:gap-20 relative
+                                className={`portfolio-project-card grid gap-10 lg:gap-20 relative
           transition-all duration-700 ${isReversed
                                         ? "py-16 lg:grid-cols-[6fr,6fr] items-center grid-flow-row-dense"
                                         : "lg:grid-cols-[6fr,6fr] items-center"
