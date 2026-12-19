@@ -6,7 +6,7 @@ function Hero() {
   return (
     <section
       id="hero"
-      className="pt-32 pb-16 lg:pb-24 relative z-10"
+      className="pt-32 pb-16 lg:pb-24 relative z-10 portfolio-enter"
     >
       <div className="lg:w-[450px] lg:h-[450px] w-[300px] h-[300px] absolute top-[6rem] lg:top-50 -left-40 lg:-left-60 border 
       border-darkGray rounded-full -z-10"></div>
