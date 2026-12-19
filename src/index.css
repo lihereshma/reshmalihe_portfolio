@@ -14,16 +14,12 @@ html {
 }
 .portfolio-enter { animation: portfolioRise .7s cubic-bezier(.2,.7,.2,1) both; }
 .portfolio-enter-delayed { animation: portfolioRise .85s cubic-bezier(.2,.7,.2,1) .14s both; }
-.portfolio-project-card {
-  transition: transform .35s ease, border-color .35s ease;
-}
 @media (hover: hover) and (pointer: fine) {
-  .portfolio-project-card:hover { transform: translateY(-5px); }
   .portfolio-project-card img { transition: transform .55s cubic-bezier(.2,.7,.2,1); }
   .portfolio-project-card img:hover { transform: scale(1.035); }
 }
 @media (prefers-reduced-motion: reduce) {
   .portfolio-enter, .portfolio-enter-delayed { animation: none !important; }
-  .portfolio-project-card, .portfolio-project-card img { transition: none !important; transform: none !important; }
+  .portfolio-project-card img { transition: none !important; transform: none !important; }
   html { scroll-behavior: auto; }
 }
