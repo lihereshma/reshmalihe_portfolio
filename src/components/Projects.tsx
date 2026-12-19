@@ -51,35 +51,30 @@ function Projects() {
         </Link>
       </div>
 
-      {/* Bound India */}
+      {/* Whoosh Car Finance */}
       <div className="grid gap-10 lg:gap-20 lg:grid-cols-[4fr,8fr] items-center mb-10">
         <div className="space-y-8">
-          <h5 className="text-3xl font-semibold">Bound India</h5>
+          <h5 className="text-3xl font-semibold">Whoosh Car Finance</h5>
           <div className="flex flex-wrap gap-2">
             <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">HTML5</span>
             <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">CSS3</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">JS/jQuery</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">PHP</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">MySQL</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">WordPress</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Elementor</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Custom Theme</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Responsive</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">CPT</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">ACF</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Optimization</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Figma</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Wordfence Security</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">React</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Vite</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Tailwind CSS</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Filament</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">APIs</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Git</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Lovable AI</span>
           </div>
           <p className="mt-4 text-lightGray">
-            Developed a WordPress website using Elementor and a custom theme, implementing ACF fields and custom post types.
-            Optimized site performance, integrated dynamic forms, and secured the platform with Wordfence.
+            Built using React + TypeScript (Vite) with a Filament backend, managed through Git, and styled using custom HTML/CSS. The foundation
+            was generated via Lovable AI and enhanced with custom features.
           </p>
         </div>
-        <div className="grid grid-cols-3 grid-rows-2 lg:grid-cols-4 lg:grid-rows-3 gap-4 h-auto lg:h-[500px]">
+        <div className="grid grid-rows-2 lg:grid-cols-4 lg:grid-rows-3 gap-4 h-auto lg:h-[500px]">
           <div className="overflow-hidden rounded-3xl bg-darkGray aspect-square col-start-1 row-start-2 lg:col-start-1 lg:row-start-2">
             <div className="flex items-center justify-center h-full">
-              <a href="https://boundindia.com" target="_blank" rel="noopener noreferrer" title="Bound India"
+              <a href="https://whooshcarfinance.co.uk" target="_blank" rel="noopener noreferrer" title="Whoosh Car Finance"
                 className="group inline-flex items-center gap-1 rounded-full text-black text-sm font-medium shadow-lg">
                 <FaLink className='transition-all duration-300 border rounded-full italic text-white bg-black px-1 py-3 w-11 h-11 -mr-4 
                 group-hover:-translate-x-2 group-hover:bg-white group-hover:text-black' />
@@ -88,14 +83,14 @@ function Projects() {
               </a>
             </div>
           </div>
-          <div className="overflow-hidden rounded-3xl bg-[#fff] col-span-2 row-span-2 col-start-2 row-start-1 lg:col-span-2 lg:row-span-2 lg:col-start-3 lg:row-start-1">
-            <img src={boundSquare} alt="Bound India" className="rounded-3xl object-cover" />
+          <div className="overflow-hidden rounded-3xl bg-darkGray col-span-2 row-span-2 col-start-2 row-start-1 lg:col-span-2 lg:row-span-2">
+            <img src={whooshSquare} alt="Whoosh Car Finance" className="rounded-3xl object-cover" />
           </div>
-          <div className="overflow-hidden rounded-3xl bg-[#fff] col-start-1 row-start-1 lg:col-start-2 lg:row-start-1">
-            <img src={boundLogo} alt="Bound India" className="p-6 rounded-3xl object-cover" />
+          <div className="overflow-hidden rounded-3xl bg-[#fff] col-start-1 row-start-1 lg:col-start-2 lg:row-start-3">
+            <img src={whooshLogo} alt="Whoosh Car Finance" className="overflow-hidden p-1 rounded-3xl object-cover" />
           </div>
-          <div className="hidden lg:block overflow-hidden rounded-3xl bg-darkGray row-span-2 row-start-2">
-            <img src={boundRectangle} alt="Bound India" className="rounded-3xl object-cover" />
+          <div className="hidden lg:block overflow-hidden rounded-3xl bg-darkGray row-span-2 col-start-4 row-start-1">
+            <img src={whooshRectangle} alt="Whoosh Car Finance" className="overflow-hidden rounded-3xl object-cover" />
           </div>
         </div>
       </div>
@@ -150,30 +145,35 @@ function Projects() {
         </div>
       </div>
 
-      {/* Whoosh Car Finance */}
+      {/* Bound India */}
       <div className="grid gap-10 lg:gap-20 lg:grid-cols-[4fr,8fr] items-center mb-10">
         <div className="space-y-8">
-          <h5 className="text-3xl font-semibold">Whoosh Car Finance</h5>
+          <h5 className="text-3xl font-semibold">Bound India</h5>
           <div className="flex flex-wrap gap-2">
             <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">HTML5</span>
             <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">CSS3</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">React</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Vite</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Tailwind CSS</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Filament</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">APIs</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Git</span>
-            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Lovable AI</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">JS/jQuery</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">PHP</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">MySQL</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">WordPress</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Elementor</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Custom Theme</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Responsive</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">CPT</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">ACF</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Optimization</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Figma</span>
+            <span className="text-sm font-mono px-3 py-1 rounded-full border border-darkGray bg-darkGray tracking-wide text-lightGray">Wordfence Security</span>
           </div>
           <p className="mt-4 text-lightGray">
-            Built using React + TypeScript (Vite) with a Filament backend, managed through Git, and styled using custom HTML/CSS. The foundation
-            was generated via Lovable AI and enhanced with custom features.
+            Developed a WordPress website using Elementor and a custom theme, implementing ACF fields and custom post types.
+            Optimized site performance, integrated dynamic forms, and secured the platform with Wordfence.
           </p>
         </div>
-        <div className="grid grid-rows-2 lg:grid-cols-4 lg:grid-rows-3 gap-4 h-auto lg:h-[500px]">
+        <div className="grid grid-cols-3 grid-rows-2 lg:grid-cols-4 lg:grid-rows-3 gap-4 h-auto lg:h-[500px]">
           <div className="overflow-hidden rounded-3xl bg-darkGray aspect-square col-start-1 row-start-2 lg:col-start-1 lg:row-start-2">
             <div className="flex items-center justify-center h-full">
-              <a href="https://whooshcarfinance.co.uk" target="_blank" rel="noopener noreferrer" title="Whoosh Car Finance"
+              <a href="https://boundindia.com" target="_blank" rel="noopener noreferrer" title="Bound India"
                 className="group inline-flex items-center gap-1 rounded-full text-black text-sm font-medium shadow-lg">
                 <FaLink className='transition-all duration-300 border rounded-full italic text-white bg-black px-1 py-3 w-11 h-11 -mr-4 
                 group-hover:-translate-x-2 group-hover:bg-white group-hover:text-black' />
@@ -182,14 +182,14 @@ function Projects() {
               </a>
             </div>
           </div>
-          <div className="overflow-hidden rounded-3xl bg-darkGray col-span-2 row-span-2 col-start-2 row-start-1 lg:col-span-2 lg:row-span-2">
-            <img src={whooshSquare} alt="Whoosh Car Finance" className="rounded-3xl object-cover" />
+          <div className="overflow-hidden rounded-3xl bg-[#fff] col-span-2 row-span-2 col-start-2 row-start-1 lg:col-span-2 lg:row-span-2 lg:col-start-3 lg:row-start-1">
+            <img src={boundSquare} alt="Bound India" className="rounded-3xl object-cover" />
           </div>
-          <div className="overflow-hidden rounded-3xl bg-[#fff] col-start-1 row-start-1 lg:col-start-2 lg:row-start-3">
-            <img src={whooshLogo} alt="Whoosh Car Finance" className="overflow-hidden p-1 rounded-3xl object-cover" />
+          <div className="overflow-hidden rounded-3xl bg-[#fff] col-start-1 row-start-1 lg:col-start-2 lg:row-start-1">
+            <img src={boundLogo} alt="Bound India" className="p-6 rounded-3xl object-cover" />
           </div>
-          <div className="hidden lg:block overflow-hidden rounded-3xl bg-darkGray row-span-2 col-start-4 row-start-1">
-            <img src={whooshRectangle} alt="Whoosh Car Finance" className="overflow-hidden rounded-3xl object-cover" />
+          <div className="hidden lg:block overflow-hidden rounded-3xl bg-darkGray row-span-2 row-start-2">
+            <img src={boundRectangle} alt="Bound India" className="rounded-3xl object-cover" />
           </div>
         </div>
       </div>
