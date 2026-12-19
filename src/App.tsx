@@ -1,5 +1,5 @@
-import { Routes, Route, useNavigate } from "react-router-dom";
-import { useEffect } from "react";
+import { Routes, Route, useNavigate, useLocation } from "react-router-dom";
+import { useEffect, useLayoutEffect } from "react";
 
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
@@ -31,6 +31,14 @@ function RestoreRoute() {
   return null;
 }
 
+function ResetScrollOnRouteChange() {
+  const { pathname } = useLocation();
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, [pathname]);
+  return null;
+}
+
 /* ----------------------------------------
    App Component
 -----------------------------------------*/
@@ -38,6 +46,7 @@ function App() {
   return (
     <div className="min-h-screen bg-black text-white font-sans overflow-x-hidden">
       <RestoreRoute />
+      <ResetScrollOnRouteChange />
       <Navbar />
 
       <main className="max-w-6xl mx-auto px-6 lg:px-8">
