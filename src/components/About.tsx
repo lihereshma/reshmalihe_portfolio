@@ -2,7 +2,7 @@ import { BsArrowUpRight } from "react-icons/bs";
 import { useInView } from "../hooks/useInView";
 import { FaLinkedinIn } from "react-icons/fa6";
 import LINKS from "../constants/links";
-import profilePic from '../assets/reshma-profile-2.jpg';
+import profilePic from '../assets/reshma-profile-2.JPG';
 
 function About() {
   const { ref, inView } = useInView<HTMLDivElement>();
