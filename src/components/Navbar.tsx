@@ -88,7 +88,7 @@ function Navbar() {
       <div
         id="mobile-navigation"
         aria-hidden={!open}
-        className={`md:hidden absolute left-0 right-0 top-full overflow-hidden border-b border-white/15 bg-[#111111] shadow-2xl transition-all duration-300 ease-out ${open ? "max-h-[420px] opacity-100 visible" : "max-h-0 opacity-0 invisible"}`}
+        className={`md:hidden absolute left-0 right-0 top-full overflow-hidden border-b border-white/15 bg-transparent shadow-2xl transition-all duration-300 ease-out ${open ? "max-h-[420px] opacity-100 visible" : "max-h-0 opacity-0 invisible"}`}
       >
         <nav aria-label="Mobile navigation" className="mx-auto max-w-6xl px-6 pb-7 pt-4">
           <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.28em] text-lightGray">Navigate</p>
@@ -106,7 +106,7 @@ function Navbar() {
               className="group flex w-full items-center gap-4 border-b border-white/10 py-4 text-left text-white transition-colors duration-200 hover:text-lightGray focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
             >
               <span className="flex-1 text-2xl font-medium tracking-tight">{item.label}</span>
-              <BsArrowUpRight aria-hidden="true" className="h-10 w-10 rounded-full border border-white/30 bg-white p-3 text-black transition-all duration-300 group-hover:translate-x-1 group-hover:rotate-45 group-hover:bg-black group-hover:text-white" />
+              <BsArrowUpRight aria-hidden="true" className="h-10 w-10 rounded-full border border-white/30 bg-transparent p-3 text-white transition-all duration-300 group-hover:translate-x-1 group-hover:rotate-45 group-hover:bg-white group-hover:text-black" />
             </button>
           ))}
         </nav>
