@@ -91,7 +91,6 @@ function Navbar() {
         className={`md:hidden absolute left-0 right-0 top-full overflow-hidden border-b border-white/15 bg-transparent shadow-2xl transition-all duration-300 ease-out ${open ? "max-h-[420px] opacity-100 visible" : "max-h-0 opacity-0 invisible"}`}
       >
         <nav aria-label="Mobile navigation" className="mx-auto max-w-6xl px-6 pb-7 pt-4">
-          <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.28em] text-lightGray">Navigate</p>
           {[
             { label: "About", target: "about" },
             { label: "Work", target: "work" },
