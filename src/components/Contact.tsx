@@ -1,4 +1,3 @@
-import DecorativeCircle from "./DecorativeCircle";
 import { FaGithub, FaLinkedin, FaCodepen } from "react-icons/fa6";
 import { useInView } from "../hooks/useInView";
 import LINKS from "../constants/links";
@@ -83,7 +82,8 @@ function Contact() {
         </div>
       </div>
 
-      <DecorativeCircle className="lg:w-[500px] lg:h-[500px] w-[600px] h-[600px] absolute -bottom-10 -right-[400px] lg:-left-40-z-10" delay="-4s" />
+      <div className="lg:w-[500px] lg:h-[500px] w-[600px] h-[600px] absolute -bottom-10 -right-[400px] lg:-left-40 border 
+      border-darkGray rounded-full -z-10"></div>
     </section>
   );
 }
