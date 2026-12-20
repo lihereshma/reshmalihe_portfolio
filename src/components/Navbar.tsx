@@ -69,60 +69,55 @@ function Navbar() {
         </nav>
 
         <button
+          type="button"
           onClick={() => setOpen((prev) => !prev)}
-          className="md:hidden rounded-full border border-white/20 p-2 text-white transition-colors duration-300 hover:bg:white/10"
-          aria-label="Toggle navigation"
+          className="md:hidden relative flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-white/5 text-white transition-colors duration-200 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+          aria-label={open ? "Close navigation menu" : "Open navigation menu"}
+          aria-expanded={open}
+          aria-controls="mobile-navigation"
         >
-          <span className="block relative w-6 h-6">
-            <span
-              className={`absolute left-0 top-1 h-0.5 w-6 bg-white rounded-full transition-transform duration-300 ease-out ${open ? "translate-y-2 rotate-45" : ""
-                }`}
-            />
-            <span
-              className={`absolute left-0 top-2.5 h-0.5 w-6 bg-white rounded-full transition-all duration-300 ease-out ${open ? "opacity-0 scale-x-0" : "opacity-100 scale-x-100"
-                }`}
-            />
-            <span
-              className={`absolute left-0 top-4 h-0.5 w-6 bg-white rounded-full transition-transform duration-300 ease-out ${open ? "-translate-y-2 -rotate-45" : ""
-                }`}
-            />
+          <span className="relative block h-5 w-5" aria-hidden="true">
+            <span className={`absolute left-0 top-[4px] h-[2px] w-5 rounded-full bg-white transition-transform duration-300 ease-in-out ${open ? "translate-y-[5px] rotate-45" : ""}`} />
+            <span className={`absolute left-0 top-[9px] h-[2px] w-5 rounded-full bg-white transition-all duration-200 ease-in-out ${open ? "scale-x-0 opacity-0" : "scale-x-100 opacity-100"}`} />
+            <span className={`absolute left-0 top-[14px] h-[2px] w-5 rounded-full bg-white transition-transform duration-300 ease-in-out ${open ? "-translate-y-[5px] -rotate-45" : ""}`} />
           </span>
         </button>
       </div>
 
       <div
+        id="mobile-navigation"
         className={`
           md:hidden overflow-hidden bg-black/90 backdrop-blur border-t border-white/10
           transition-all duration-300 ease-out
-          ${open ? "max-h-60 opacity-100" : "max-h-0 opacity-0"}
+          ${open ? "max-h-72 opacity-100" : "max-h-0 opacity-0"}
         `}
       >
-        <nav className="max-w-6xl mx-auto px-6 py-3 flex flex-col gap-2 text-sm">
+        <nav className="max-w-6xl mx-auto px-6 py-4 flex flex-col gap-1 text-base">
           <button
             type="button"
             onClick={() => handleNavClick("about")}
-            className="py-2 text-left hover:text-gray-300 transition-colors"
+            className="rounded-lg px-3 py-3 text-left text-lightGray transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
           >
             About
           </button>
           <button
             type="button"
             onClick={() => handleNavClick("projects")}
-            className="py-2 text-left hover:text-gray-300 transition-colors"
+            className="rounded-lg px-3 py-3 text-left text-lightGray transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
           >
             Projects
           </button>
           <button
             type="button"
             onClick={() => handleNavClick("work")}
-            className="py-2 text-left hover:text-gray-300 transition-colors"
+            className="rounded-lg px-3 py-3 text-left text-lightGray transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
           >
             Work
           </button>
           <button
             type="button"
             onClick={() => handleNavClick("contact")}
-            className="py-2 text-left hover:text-gray-300 transition-colors"
+            className="rounded-lg px-3 py-3 text-left text-lightGray transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
           >
             Contacts
           </button>
