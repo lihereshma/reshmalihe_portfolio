@@ -21,7 +21,7 @@ function About() {
         <h3 className="text-4xl">... /About me ...</h3>
 
         <p className="text-lightGray">
-          Hi, I'm Reshma — a <span className="text-white italic">front-end developer </span>with <span className="text-white italic">4+ years </span>
+          Hi, I'm Reshma — a <span className="text-white italic">front-end developer </span>with <span className="text-white italic">5+ years </span>
           of experience working on <span className="text-white italic">production-ready </span>websites and applications across diverse projects.
         </p>
       </div>
