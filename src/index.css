@@ -23,3 +23,15 @@ html {
   .portfolio-project-card img { transition: none !important; transform: none !important; }
   html { scroll-behavior: auto; }
 }
+
+/* Decorative circles: slow ambient float with independent scroll parallax. */
+@keyframes portfolioCircleFloat {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(9px, -12px, 0); }
+}
+.portfolio-floating-circle {
+  animation: portfolioCircleFloat 11s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-floating-circle { animation: none !important; }
+}
