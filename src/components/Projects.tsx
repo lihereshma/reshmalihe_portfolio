@@ -1,4 +1,3 @@
-import DecorativeCircle from "./DecorativeCircle";
 import { BsArrowRight, BsArrowUpRight } from "react-icons/bs";
 import { FaLink } from "react-icons/fa6";
 import { useInView } from "../hooks/useInView";
@@ -26,7 +25,8 @@ function Projects() {
         ${inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}
       `}
     >
-      <DecorativeCircle className="lg:w-[800px] lg:h-[800px] w-[600px] h-[600px] absolute top-10 -right-[400px]-z-10" delay="-2.5s" />
+      <div className="lg:w-[800px] lg:h-[800px] w-[600px] h-[600px] absolute top-10 -right-[400px] border 
+      border-darkGray rounded-full -z-10"></div>
 
       <div className="flex items-center justify-between gap-6 mb-8 lg:mb-20">
         <h3 className="text-5xl lg:text-7rem font-semibold font-mono">Projects</h3>
