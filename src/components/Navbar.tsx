@@ -86,41 +86,29 @@ function Navbar() {
 
       <div
         id="mobile-navigation"
-        className={`
-          md:hidden overflow-hidden bg-black/90 backdrop-blur border-t border-white/10
-          transition-all duration-300 ease-out
-          ${open ? "max-h-72 opacity-100" : "max-h-0 opacity-0"}
-        `}
+        aria-hidden={!open}
+        className={`md:hidden absolute left-0 right-0 top-full overflow-hidden border-b border-white/15 bg-[#111111]/95 shadow-2xl backdrop-blur-xl transition-all duration-300 ease-out ${open ? "max-h-[420px] opacity-100 visible" : "max-h-0 opacity-0 invisible"}`}
       >
-        <nav className="max-w-6xl mx-auto px-6 py-4 flex flex-col gap-1 text-base">
-          <button
-            type="button"
-            onClick={() => handleNavClick("about")}
-            className="rounded-lg px-3 py-3 text-left text-lightGray transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
-          >
-            About
-          </button>
-          <button
-            type="button"
-            onClick={() => handleNavClick("projects")}
-            className="rounded-lg px-3 py-3 text-left text-lightGray transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
-          >
-            Projects
-          </button>
-          <button
-            type="button"
-            onClick={() => handleNavClick("work")}
-            className="rounded-lg px-3 py-3 text-left text-lightGray transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
-          >
-            Work
-          </button>
-          <button
-            type="button"
-            onClick={() => handleNavClick("contact")}
-            className="rounded-lg px-3 py-3 text-left text-lightGray transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
-          >
-            Contacts
-          </button>
+        <nav aria-label="Mobile navigation" className="mx-auto max-w-6xl px-6 pb-7 pt-4">
+          <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.28em] text-lightGray">Navigate</p>
+          {[
+            { label: "About", target: "about", number: "01" },
+            { label: "Work", target: "work", number: "02" },
+            { label: "Projects", target: "projects", number: "03" },
+            { label: "Contact", target: "contact", number: "04" },
+          ].map((item) => (
+            <button
+              key={item.target}
+              type="button"
+              tabIndex={open ? 0 : -1}
+              onClick={() => handleNavClick(item.target)}
+              className="group flex w-full items-center gap-4 border-b border-white/10 py-4 text-left text-white transition-colors duration-200 hover:text-lightGray focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+            >
+              <span className="w-6 font-mono text-xs text-lightGray">{item.number}</span>
+              <span className="flex-1 text-2xl font-medium tracking-tight">{item.label}</span>
+              <span aria-hidden="true" className="text-xl text-lightGray transition-transform duration-200 group-hover:translate-x-1">↗</span>
+            </button>
+          ))}
         </nav>
       </div>
     </header>
