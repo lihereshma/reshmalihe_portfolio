@@ -1,8 +1,14 @@
 import { BsArrowUpRight } from "react-icons/bs";
 import { useInView } from "../hooks/useInView";
-import { FaLinkedinIn } from "react-icons/fa6";
 import LINKS from "../constants/links";
-import profilePic from '../assets/reshma-photo.jpg';
+import profilePic from "../assets/reshma-photo.jpg";
+
+const expertise = [
+  { number: "01", title: "Frontend development", detail: "HTML5, CSS3, JavaScript, React, TypeScript, responsive UI" },
+  { number: "02", title: "WordPress & CMS", detail: "Custom themes, Elementor, ACF, custom post types, PHP" },
+  { number: "03", title: "Performance & integrations", detail: "Web performance, SEO, accessibility, REST APIs, GA4" },
+  { number: "04", title: "Tools & collaboration", detail: "Figma, Git, GitHub, Tailwind CSS, Bootstrap, AI-assisted workflows" },
+];
 
 function About() {
   const { ref, inView } = useInView<HTMLDivElement>();
@@ -11,82 +17,55 @@ function About() {
     <section
       id="about"
       ref={ref}
-      className={`
-        pt-16 lg:pt-24
-        transition-all duration-700 ease-out
-        ${inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}
-      `}
+      className={`relative py-20 lg:py-28 transition-all duration-700 ease-out ${inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
     >
-      <div className="grid lg:grid-cols-[1fr,1fr] justify-start gap-6 mb-10 lg:mb-20">
-        <h3 className="text-4xl">... /About me ...</h3>
-
-        <p className="text-lightGray">
-          Hi, I'm Reshma — a <span className="text-white italic">front-end developer </span>with <span className="text-white italic">4+ years </span>
-          of experience working on <span className="text-white italic">production-ready </span>websites and applications across diverse projects.
-        </p>
+      <div className="mb-12 flex items-center gap-4">
+        <span className="font-mono text-xs tracking-[0.25em] text-lightGray">01 / THE PERSON BEHIND THE PIXELS</span>
+        <span className="h-px flex-1 bg-white/15" />
       </div>
 
-      <div className="grid gap-10 lg:grid-cols-[7fr,5fr] lg:gap-20 items-start grid-flow-row-dense">
-
-        <div className="space-y-8 order-2 lg:order-1">
-          <div className="flex items-center flex-wrap gap-4">
-            <div className="bg-white rounded-3xl border  border-darkGray p-5 space-y-4">
-              <h4 className="font-semibold text-black">Front-End Development</h4>
-              <p className="text-black leading-relaxed text-sm font-mono">
-                HTML5 / CSS3 / JavaScript (ES6+) / jQuery / React.js / TypeScript / PHP / Laravel / Responsive Design / Cross-Browser Compatibility
-              </p>
-            </div>
-
-            <div className="bg-black flex-1 rounded-3xl border border-darkGray p-5 space-y-4">
-              <h4 className="font-semibold text-white">UI Styling & Design</h4>
-              <p className="leading-relaxed text-sm text-lightGray font-mono">
-                Tailwind CSS / SCSS / SASS / Bootstrap / Material UI / Figma / Web Accessibility Standards
-              </p>
-            </div>
-
-            <div className="bg-black flex-1 space-y-4 text-center">
-              <a href={LINKS.linkedin} title="View LinkedIn" className="group inline-flex items-center gap-1 rounded-full text-black text-sm font-medium shadow-lg">
-                <FaLinkedinIn className='transition-all duration-300 border rounded-full italic text-white bg-black px-1 py-3 w-11 h-11 -mr-4 
-                group-hover:-translate-x-2 group-hover:bg-white group-hover:text-black' />
-                <BsArrowUpRight className='transition-all duration-300 border rounded-full italic bg-white p-3 w-11 h-11 
-                group-hover:translate-x-2 group-hover:bg-black group-hover:text-white group-hover:rotate-45' />
-              </a>
-            </div>
-
-            <div className="bg-black rounded-3xl border border-darkGray p-5 space-y-4">
-              <h4 className="font-semibold text-white">WordPress Development</h4>
-              <p className="leading-relaxed text-sm text-lightGray font-mono">
-                Custom Theme Development / Gutenberg Blocks / Elementor / Advanced Custom Fields (ACF) / Custom Post Types (CPT) / WooCommerce / Performance Optimization / SEO Basics / Plugin Integration
-              </p>
-            </div>
-
-            <div className="bg-black flex-1 space-y-4">
-              <p className="text-lightGray max-w-full">
-                Some of the <span className="text-white italic">technologies
-                  and tools </span>I work with to build modern web applications.
-              </p>
-            </div>
-
-            <div className="bg-black flex-1 rounded-3xl border border-darkGray p-5 space-y-4">
-              <h4 className="font-semibold text-white">Tools, AI & Integrations</h4>
-              <p className="leading-relaxed text-sm text-lightGray font-mono">
-                Git / GitHub / VS Code / CI/CD / ChatGPT / REST APIs / CRM Integration (HubSpot, Zoho) / Payment Gateway Integration / Google Analytics (GA4)
-              </p>
-            </div>
+      <div className="grid items-start gap-12 lg:grid-cols-[5fr_7fr] lg:gap-20">
+        <div className="relative">
+          <div className="overflow-hidden rounded-3xl border border-white/15 bg-darkGray">
+            <img src={profilePic} alt="Reshma Lihe" className="block h-[400px] w-full object-cover sm:h-[520px] lg:h-[560px]" />
+          </div>
+          <div className="absolute -bottom-5 right-5 rounded-2xl border border-white/20 bg-black px-5 py-4 shadow-xl">
+            <span className="block font-mono text-3xl font-semibold">5+</span>
+            <span className="block text-xs uppercase tracking-widest text-lightGray">Years of experience</span>
           </div>
         </div>
 
-        <div className="bg-black h-[500px] overflow-hiddenbg-black lg:ml-20 rounded-3xl overflow-hidden border border-darkGray flex items-center justify-center order-1 lg:order-2">
-          <img
-            src={profilePic}
-            alt="Reshma Lihe"
-            className="h-full w-full object-cover"
-          />
+        <div className="lg:pt-4">
+          <p className="mb-4 font-mono text-xs uppercase tracking-[0.2em] text-lightGray">About me</p>
+          <h2 className="font-mono text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+            Code with purpose.<span className="block text-lightGray">Design with care.</span>
+          </h2>
+          <div className="mt-8 max-w-2xl space-y-5 text-base leading-8 text-lightGray">
+            <p>
+              Hi, I'm <span className="font-semibold text-white">Reshma</span> — a frontend developer with 5+ years of experience turning ideas and designs into fast, responsive, user-friendly digital experiences.
+            </p>
+            <p>
+              My work spans custom WordPress websites, landing pages, and React-based interfaces. I enjoy the details that make a website feel right: clean layouts, thoughtful interactions, accessibility, and performance.
+            </p>
+          </div>
+
+          <div className="mt-10 border-t border-white/15">
+            {expertise.map((item) => (
+              <div key={item.number} className="grid grid-cols-[2rem_1fr] gap-4 border-b border-white/15 py-5 sm:grid-cols-[2rem_1fr]">
+                <span className="pt-1 font-mono text-xs text-lightGray">{item.number}</span>
+                <div>
+                  <h3 className="text-lg font-semibold">{item.title}</h3>
+                  <p className="mt-1 text-sm leading-6 text-lightGray">{item.detail}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <a href={LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-3 border-b border-white pb-2 font-semibold transition-colors hover:text-lightGray">
+            Connect with me on LinkedIn <BsArrowUpRight aria-hidden="true" />
+          </a>
         </div>
       </div>
-
-      <div className="lg:w-[600px] lg:h-[600px] w-[700px] h-[700px] absolute top-0 -right-[400px] lg:-right-40 border 
-      border-darkGray rounded-full -z-10"></div>
     </section>
   );
 }
