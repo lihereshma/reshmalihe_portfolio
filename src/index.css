@@ -23,18 +23,3 @@ html {
   .portfolio-project-card img { transition: none !important; transform: none !important; }
   html { scroll-behavior: auto; }
 }
-
-/* Hero social links: restrained interactions matching the original dark theme. */
-.hero-social {
-  display: inline-flex;
-  width: 44px;
-  height: 44px;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid rgba(255,255,255,.24);
-  border-radius: 9999px;
-  color: #fff;
-  transition: background-color .25s ease, color .25s ease, border-color .25s ease;
-}
-.hero-social:hover { background: #fff; color: #000; border-color: #fff; }
-@media (prefers-reduced-motion: reduce) { .hero-social { transition: none; } }
