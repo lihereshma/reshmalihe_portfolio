@@ -56,27 +56,27 @@ function Contact() {
             </div>
           </div>
 
-          <div className="flex flex-wrap items-center justify-start gap-4 mt-4 italic">
+          <div className="flex flex-nowrap items-center justify-start gap-2 sm:gap-4 mt-4 italic">
             <a
               href={LINKS.github} title='View GitHub'
-              className="px-5 md:px-8 py-3 rounded-full border bg-black border-darkGray text-xs md:text-sm 
-              flex items-center gap-2 hover:bg-white hover:text-black transition duration-500"
+              className="px-2.5 sm:px-5 md:px-8 py-2.5 sm:py-3 rounded-full border bg-black border-darkGray text-[11px] sm:text-xs md:text-sm whitespace-nowrap 
+              flex items-center gap-1.5 sm:gap-2 hover:bg-white hover:text-black transition duration-500"
             >
-              <FaGithub className="w-4 h-4" /><span>GitHub</span>
+              <FaGithub className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" /><span>GitHub</span>
             </a>
             <a
               href={LINKS.linkedin} title='View LinkedIn'
-              className="px-5 md:px-8 py-3 rounded-full border bg-black border-darkGray text-xs md:text-sm 
-              flex items-center gap-2 hover:bg-white hover:text-black transition duration-500"
+              className="px-2.5 sm:px-5 md:px-8 py-2.5 sm:py-3 rounded-full border bg-black border-darkGray text-[11px] sm:text-xs md:text-sm whitespace-nowrap 
+              flex items-center gap-1.5 sm:gap-2 hover:bg-white hover:text-black transition duration-500"
             >
-              <FaLinkedin className="w-4 h-4" /><span>LinkedIn</span>
+              <FaLinkedin className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" /><span>LinkedIn</span>
             </a>
             <a
               href={LINKS.codepen} title='View CodePen'
-              className="px-5 md:px-8 py-3 rounded-full border bg-black border-darkGray text-xs md:text-sm 
-              flex items-center gap-2 hover:bg-white hover:text-black transition duration-500"
+              className="px-2.5 sm:px-5 md:px-8 py-2.5 sm:py-3 rounded-full border bg-black border-darkGray text-[11px] sm:text-xs md:text-sm whitespace-nowrap 
+              flex items-center gap-1.5 sm:gap-2 hover:bg-white hover:text-black transition duration-500"
             >
-              <FaCodepen className="w-4 h-4" /><span>CodePen</span>
+              <FaCodepen className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" /><span>CodePen</span>
             </a>
           </div>
         </div>
