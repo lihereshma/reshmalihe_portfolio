@@ -21,8 +21,7 @@ function About() {
         <h3 className="text-4xl">... /About me ...</h3>
 
         <p className="text-lightGray">
-          Hi, I'm Reshma — a <span className="text-white italic">front-end developer </span>with <span className="text-white italic">5+ years </span>
-          of experience working on <span className="text-white italic">production-ready </span>websites and applications across diverse projects.
+          Hi, I'm Reshma — a <span className="text-white italic">front-end developer </span>with <span className="text-white italic">5+ years </span>of experience transforming designs into responsive, high-performing websites and web applications. I specialize in creating <span className="text-white italic">clean, intuitive interfaces </span>that balance functionality, usability, and performance.
         </p>
       </div>
 
