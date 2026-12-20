@@ -1,3 +1,4 @@
+import { BsArrowUpRight } from "react-icons/bs";
 import { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 
@@ -87,15 +88,15 @@ function Navbar() {
       <div
         id="mobile-navigation"
         aria-hidden={!open}
-        className={`md:hidden absolute left-0 right-0 top-full overflow-hidden border-b border-white/15 bg-[#111111]/95 shadow-2xl backdrop-blur-xl transition-all duration-300 ease-out ${open ? "max-h-[420px] opacity-100 visible" : "max-h-0 opacity-0 invisible"}`}
+        className={`md:hidden absolute left-0 right-0 top-full overflow-hidden border-b border-white/15 bg-[#111111] shadow-2xl transition-all duration-300 ease-out ${open ? "max-h-[420px] opacity-100 visible" : "max-h-0 opacity-0 invisible"}`}
       >
         <nav aria-label="Mobile navigation" className="mx-auto max-w-6xl px-6 pb-7 pt-4">
           <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.28em] text-lightGray">Navigate</p>
           {[
-            { label: "About", target: "about", number: "01" },
-            { label: "Work", target: "work", number: "02" },
-            { label: "Projects", target: "projects", number: "03" },
-            { label: "Contact", target: "contact", number: "04" },
+            { label: "About", target: "about" },
+            { label: "Work", target: "work" },
+            { label: "Projects", target: "projects" },
+            { label: "Contact", target: "contact" },
           ].map((item) => (
             <button
               key={item.target}
@@ -104,9 +105,8 @@ function Navbar() {
               onClick={() => handleNavClick(item.target)}
               className="group flex w-full items-center gap-4 border-b border-white/10 py-4 text-left text-white transition-colors duration-200 hover:text-lightGray focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
             >
-              <span className="w-6 font-mono text-xs text-lightGray">{item.number}</span>
               <span className="flex-1 text-2xl font-medium tracking-tight">{item.label}</span>
-              <span aria-hidden="true" className="text-xl text-lightGray transition-transform duration-200 group-hover:translate-x-1">↗</span>
+              <BsArrowUpRight aria-hidden="true" className="h-10 w-10 rounded-full border border-white/30 bg-white p-3 text-black transition-all duration-300 group-hover:translate-x-1 group-hover:rotate-45 group-hover:bg-black group-hover:text-white" />
             </button>
           ))}
         </nav>
