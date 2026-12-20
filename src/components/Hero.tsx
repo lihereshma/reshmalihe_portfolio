@@ -18,8 +18,7 @@ function Hero() {
             <span className="block text-right mt-3">Developer</span>
           </h2>
           <p className="text-lightGray max-w-full">
-            Focused on building <span className="text-white italic">scalable, maintainable, </span>
-            and <span className="text-white italic">user-centric </span>web applications.
+            Crafting <span className="text-white italic">responsive, high-performance, </span>and <span className="text-white italic">user-centric </span>digital experiences.
           </p>
         </div>
 
@@ -52,8 +51,7 @@ function Hero() {
 
         <div className="flex items-center justify-between gap-6">
           <p className="text-lightGray max-w-76">
-            Focused on building <span className="text-white italic">scalable, maintainable, </span>
-            and <span className="text-white italic">user-centric </span>web applications.
+            Crafting <span className="text-white italic">responsive, high-performance, </span>and <span className="text-white italic">user-centric </span>digital experiences.
           </p>
           <h2 className="sm:text-4rem lg:text-7rem font-semibold font-mono">
             <span className="block">Developer</span>
